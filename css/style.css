@@ -1,0 +1,80 @@
+body {
+    background-color: #0a0a0a;
+    color: #eee;
+    font-family: "Georgia", serif;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 30px;
+    color: #f5a623;
+    text-shadow: 0 0 15px #f5a623;
+}
+
+h2 {
+    color: #f5a623;
+    margin-top: 40px;
+    border-bottom: 2px solid #f5a623;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.15em;
+}
+
+em {
+    color: #c7b370;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: #f5a623;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #f5a623;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* Complementos novos para layout das seções */
+
+section {
+    margin-bottom: 50px;
+}
+
+/* Destaque sutil para a primeira seção (Quem Somos) */
+section:first-of-type {
+    background-color: #1a1a1a;
+    padding: 20px 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #f5a623aa;
+}
